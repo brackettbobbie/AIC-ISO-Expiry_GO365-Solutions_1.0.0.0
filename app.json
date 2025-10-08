@@ -1,0 +1,33 @@
+{
+  "id": "e40d2651-33b4-45df-81d2-f7e5d825170a",
+  "name": "AIC ISO-Expiry",
+  "publisher": "BBrackett",
+  "version": "1.0.0.2",
+  "runtime": "15.0",
+  "target": "Cloud",
+  "application": "26.0.0.0",
+  "platform": "26.0.0.0",
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true,
+    "applyToDevExtension": false
+  },
+  "features": [
+    "NoImplicitWith"
+  ],
+  "dependencies": [
+    {
+      "id": "7ed987e9-f8d8-437b-964a-ac7a1b0d57f9",
+      "name": "VendorCardCertsExt",
+      "version": "1.0.0.0",
+      "publisher": "GO365 Solutions"
+    }
+  ],
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ]
+}
